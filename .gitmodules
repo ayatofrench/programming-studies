@@ -1,0 +1,3 @@
+[submodule "emulation/chip-8-odin/lib/karl2d"]
+	path = emulation/chip-8-odin/lib/karl2d
+	url = https://github.com/karl-zylinski/karl2d
